@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>IRON PULSE · PULSE PINBALL</title>
+<meta name="description" content="Kostenloser Flipper von IRON PULSE. Wochen-Highscore gewinnt 1 Woche IRON PULSE App gratis. Feel the beat of iron.">
+<meta property="og:title" content="IRON PULSE · PULSE PINBALL">
+<meta property="og:description" content="Kostenlos spielen. Wochen-Highscore gewinnt 1 Woche IRON PULSE App gratis.">
+<meta property="og:image" content="bilder/logo.png">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="bilder/icon-192.png">
+<link rel="apple-touch-icon" href="bilder/icon-192.png">
+<link rel="stylesheet" href="flipper.css">
+</head>
+<body>
+
+<div id="spiel" hidden>
+  <header id="hud">
+    <div class="hud-zeile">
+      <div class="hud-punkte"><span id="hPunkte">0</span><small id="hMult"></small></div>
+      <div class="hud-puls" id="hPulsBox">
+        <svg viewBox="0 0 40 20" aria-hidden="true"><polyline points="0,12 12,12 15,6 18,15 22,2 26,18 29,10 32,12 40,12"/></svg>
+        <span id="hPuls">72</span><small>BPM</small>
+        <div class="puls-balken"><i id="hPulsBalken"></i></div>
+      </div>
+      <div class="hud-rechts">
+        <div class="hud-baelle" id="hBaelle"></div>
+        <button class="hud-knopf" id="pauseKnopf" aria-label="Pause">❚❚</button>
+      </div>
+    </div>
+    <div class="hud-mission" id="hMission"><span id="hMissionText"></span><b id="hMissionStand"></b><i id="hMissionZeit"></i></div>
+  </header>
+  <main id="feld">
+    <canvas id="tisch"></canvas>
+    <div id="meldung" aria-live="polite"></div>
+    <div id="werbung"></div>
+    <div id="track"></div>
+    <div id="kolbenHinweis"></div>
+  </main>
+  <aside id="seite"></aside>
+</div>
+
+<section id="start" class="schirm"></section>
+<section id="ende" class="schirm" hidden></section>
+<section id="pause" class="schirm" hidden></section>
+<div id="dialog" hidden><div class="dlg-box" role="dialog" aria-modal="true"></div></div>
+<script src="pinball.min.js"></script>
+</body>
+</html>
