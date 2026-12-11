@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>IRON PULSE – Feel the beat of iron.</title>
-<meta name="description" content="IRON PULSE: App öffnen oder Video ansehen">
+<meta name="description" content="IRON PULSE: App öffnen, Video ansehen oder Flipper spielen">
 <meta property="og:title" content="IRON PULSE – Feel the beat of iron.">
-<meta property="og:description" content="App öffnen oder Video ansehen · Deschide aplicația sau vezi videoclipul · Open the app or watch the video">
+<meta property="og:description" content="App öffnen, Video ansehen oder Flipper spielen · Deschide aplicația, vezi videoclipul sau joacă pinball · Open the app, watch the video or play pinball">
 <meta property="og:image" content="film/promo.jpg">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="icons/icon-192.png">
@@ -25,6 +25,7 @@
   .knopf small { display: block; margin-top: 6px; font-size: 13px; font-weight: 400; letter-spacing: 0; text-transform: none; }
   .app { background: #c8102e; color: #fff; }
   .film { background: #fff; color: #c8102e; }
+  .spiel { background: #16202b; color: #fff; border-color: #16202b; }
   #filme { display: none; margin-top: 26px; text-align: left; }
   #filme.an { display: block; }
   h2 { font-size: 15px; letter-spacing: 2px; text-transform: uppercase; color: #c8102e; margin: 22px 0 8px; }
@@ -41,6 +42,7 @@
   <div class="wahl">
     <a class="knopf app" href="./"><span data-t="app"></span><small data-t="appSub"></small></a>
     <button class="knopf film" id="zeigen"><span data-t="film"></span><small data-t="filmSub"></small></button>
+    <a class="knopf spiel" href="flipper/"><span data-t="spiel"></span><small data-t="spielSub"></small></a>
   </div>
   <section id="filme">
     <h2 data-t="tour"></h2>
@@ -55,13 +57,16 @@
   var T = {
     de: { app: '📱 App öffnen', appSub: 'Direkt im Browser, ohne Download. Auf dem Handy über „Zum Startbildschirm“ als App speichern.',
       film: '▶ Video ansehen', filmSub: 'Die App-Tour (7 Minuten) und der Werbefilm (1,5 Minuten)',
-      tour: 'App-Tour – ein Tag mit IRON PULSE', promo: 'Werbefilm', hinweis: 'Die Videos sind auf Englisch.' },
+      tour: 'App-Tour – ein Tag mit IRON PULSE', promo: 'Werbefilm', hinweis: 'Die Videos sind auf Englisch.',
+      spiel: '🎮 Flipper spielen', spielSub: 'PULSE PINBALL – der Wochen-Highscore gewinnt 1 Woche App gratis' },
     ro: { app: '📱 Deschide aplicația', appSub: 'Direct în browser, fără descărcare. Pe telefon o poți salva cu „Adaugă pe ecranul principal”.',
       film: '▶ Vezi videoclipul', filmSub: 'Turul aplicației (7 minute) și clipul de prezentare (1,5 minute)',
-      tour: 'Turul aplicației – o zi cu IRON PULSE', promo: 'Clip de prezentare', hinweis: 'Videoclipurile sunt în limba engleză.' },
+      tour: 'Turul aplicației – o zi cu IRON PULSE', promo: 'Clip de prezentare', hinweis: 'Videoclipurile sunt în limba engleză.',
+      spiel: '🎮 Joacă pinball', spielSub: 'PULSE PINBALL – scorul săptămânii câștigă 1 săptămână de aplicație gratuit' },
     en: { app: '📱 Open the app', appSub: 'Right in the browser, no download. On your phone, use “Add to Home Screen” to keep it as an app.',
       film: '▶ Watch the video', filmSub: 'The app tour (7 minutes) and the promo film (1.5 minutes)',
-      tour: 'App tour – a day with IRON PULSE', promo: 'Promo film', hinweis: '' }
+      tour: 'App tour – a day with IRON PULSE', promo: 'Promo film', hinweis: '',
+      spiel: '🎮 Play pinball', spielSub: 'PULSE PINBALL – the weekly high score wins 1 week of the app for free' }
   };
   function sprache(l) {
     document.documentElement.lang = l;
